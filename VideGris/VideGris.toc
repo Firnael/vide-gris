@@ -5,6 +5,6 @@
 ## Version: 1.0.0
 ## Author: Audron
 ## X-License: MIT
-## IconTexture: Interface\Icons\INV_Misc_Coin_02
+## IconTexture: Interface\AddOns\VideGris\Media\Logo
 
 Core.lua

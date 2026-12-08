@@ -1,3 +1,5 @@
+<img src="logo.png" alt="" width="96" align="right">
+
 # Vide Gris
 
 Addon WoW Forever : dès que tu parles à un marchand, tes objets gris sont vendus, et une ligne
